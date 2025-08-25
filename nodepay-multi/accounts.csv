@@ -1,0 +1,3 @@
+email,password,label
+user1@example.com,secret,acc1
+user2@example.com,secret,acc2
